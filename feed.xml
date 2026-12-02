@@ -4,10 +4,17 @@
     <title>Mobile Dev &amp; Flutter Engineers Hub</title>
     <link>https://jibranpcccc.github.io/ios-android-mobile-dev-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 07:13:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:07:36 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/ios-android-mobile-dev-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: Android Devs Official Telegram (Telegram)</title>
+      <link>https://t.me/androiddev</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#androiddev-telegram-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 08:07:36 GMT</pubDate>
+      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Global Telegram community featuring daily Android architectural articles, Jetpack libraries, Kotlin multiplatform discussions, and job boards.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Android Developers Discord (Discord)</title>
       <link>https://discord.gg/android</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#android-discord-2026-11-30</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#ios-android-mobile-dev-hub-discord-20261102-1-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:00:30 GMT</pubDate>
       <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Community server discussing Claude API integrations, prompt techniques, and AI safety evaluations.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/ClaudeAI Anthropic Community (Reddit)</title>
-      <link>https://www.reddit.com/r/ClaudeAI/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#ios-android-mobile-dev-hub-reddit-20261101-1-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 09:06:33 GMT</pubDate>
-      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Community focused on Anthropic's Claude models, Sonnet coding workflows, artifacts, and long-context capabilities.</description>
     </item>
   </channel>
 </rss>
