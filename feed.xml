@@ -4,10 +4,17 @@
     <title>Mobile Dev &amp; Flutter Engineers Hub</title>
     <link>https://jibranpcccc.github.io/ios-android-mobile-dev-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 09:32:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:00:36 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/ios-android-mobile-dev-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: Apple Developers Discord Lounge (Discord)</title>
+      <link>https://discord.gg/apple</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#apple-discord-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:36 GMT</pubDate>
+      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Collaborative Discord server for iOS, macOS, watchOS, and visionOS developers sharing project betas, TestFlight links, and UI designs.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/swift Community (Reddit)</title>
       <link>https://www.reddit.com/r/swift/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#swift-reddit-2026-12-06</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#ios-android-mobile-dev-hub-github-20261104-1-2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 06:00:39 GMT</pubDate>
       <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Official PyTorch open-source discussions on CUDA acceleration, model architectures, and compiler backends.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: LangChain Official Discord (Discord)</title>
-      <link>https://github.com/langchain-ai/langchain/discussions</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#ios-android-mobile-dev-hub-discord-20261103-1-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 06:00:32 GMT</pubDate>
-      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Community dedicated to building LLM applications with LangChain, LangSmith, and LangGraph agent architectures.</description>
     </item>
   </channel>
 </rss>
