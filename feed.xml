@@ -4,10 +4,17 @@
     <title>Mobile Dev &amp; Flutter Engineers Hub</title>
     <link>https://jibranpcccc.github.io/ios-android-mobile-dev-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 08:44:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:50:42 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/ios-android-mobile-dev-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: The Programmers Hangout (Mobile Channel) (Discord)</title>
+      <link>https://discord.gg/programming</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#programming-discord-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:50:42 GMT</pubDate>
+      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Massive Discord developer guild featuring active specialized channels for mobile app architecture, iOS, Android, and cross-platform engineering.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/mobiledev Community (Reddit)</title>
       <link>https://www.reddit.com/r/mobiledev/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#mobiledev-reddit-2026-12-18</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#ios-android-mobile-dev-hub-reddit-20261111-1-2026-11-11</guid>
       <pubDate>Wed, 11 Nov 2026 06:00:31 GMT</pubDate>
       <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Tips, methodologies, writeups, and bounty program discussions for HackerOne and Bugcrowd researchers.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/ethicalhacking Community (Reddit)</title>
-      <link>https://www.reddit.com/r/ethicalhacking/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#ios-android-mobile-dev-hub-reddit-20261110-1-2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 06:00:39 GMT</pubDate>
-      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Ethical hacking guides, Kali Linux tools, network reconnaissance, and offensive security learning resources.</description>
     </item>
   </channel>
 </rss>
