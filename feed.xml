@@ -4,10 +4,17 @@
     <title>Mobile Dev &amp; Flutter Engineers Hub</title>
     <link>https://jibranpcccc.github.io/ios-android-mobile-dev-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 07:19:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:00:31 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/ios-android-mobile-dev-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: DevCord Mobile Development Guild (Discord)</title>
+      <link>https://discord.gg/devcord</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#devcord-discord-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:31 GMT</pubDate>
+      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Developer community on Discord dedicated to clean architecture, full-stack mobile integrations, and pair-programming sessions.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/AppDevelopers Community (Reddit)</title>
       <link>https://www.reddit.com/r/AppDevelopers/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#appdevelopers-reddit-2026-12-26</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#ios-android-mobile-dev-hub-telegram-20261117-1-2026-11-17</guid>
       <pubDate>Tue, 17 Nov 2026 06:12:35 GMT</pubDate>
       <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Immediate alerts on 0-day exploits, CVE disclosures, ransomware attacks, and critical enterprise patches.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: TryHackMe Official Discord (Discord)</title>
-      <link>https://discord.gg/tryhackme</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#ios-android-mobile-dev-hub-discord-20261116-1-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 07:17:39 GMT</pubDate>
-      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Beginner and intermediate hands-on cybersecurity learning platform with active study groups and walkthrough support.</description>
     </item>
   </channel>
 </rss>
