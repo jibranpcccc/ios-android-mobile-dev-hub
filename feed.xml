@@ -4,10 +4,17 @@
     <title>Mobile Dev &amp; Flutter Engineers Hub</title>
     <link>https://jibranpcccc.github.io/ios-android-mobile-dev-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:49:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:50:26 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/ios-android-mobile-dev-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: The Code Lounge (Mobile Engineers) (Discord)</title>
+      <link>https://discord.gg/code</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#code-discord-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:50:26 GMT</pubDate>
+      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Tech community on Discord with dedicated mobile dev lounges for code reviews, architecture debates, and performance profiling.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/SwiftUI Community (Reddit)</title>
       <link>https://www.reddit.com/r/SwiftUI/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#swiftui-reddit-2026-12-31</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#flutter-discord-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 06:00:45 GMT</pubDate>
       <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: Official Discord server for Google Flutter engineers with live help channels, widget discussions, package showcases, and job postings.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/FlutterDev Official Community (Reddit)</title>
-      <link>https://www.reddit.com/r/FlutterDev/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/ios-android-mobile-dev-hub/#flutterdev-reddit-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 07:21:21 GMT</pubDate>
-      <description>Newly verified community added to Mobile Dev &amp; Flutter Engineers Hub: The premier Reddit community for Flutter &amp; Dart developers, covering cross-platform architecture, state management with Bloc/Riverpod, and app performance tuning.</description>
     </item>
   </channel>
 </rss>

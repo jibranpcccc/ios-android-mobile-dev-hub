@@ -1,5 +1,24 @@
 [
   {
+    "id": "code-discord",
+    "title": "The Code Lounge (Mobile Engineers)",
+    "platform": "Discord",
+    "category": "Mobile Architecture",
+    "memberCount": "95,000+ members",
+    "description": "Tech community on Discord with dedicated mobile dev lounges for code reviews, architecture debates, and performance profiling.",
+    "joinUrl": "https://discord.gg/code",
+    "tags": [
+      "code",
+      "discord",
+      "mobile",
+      "engineering"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "swiftui-reddit",
     "title": "r/SwiftUI Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1518,24 +1537,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "code-discord",
-    "title": "The Code Lounge (Mobile Engineers)",
-    "platform": "Discord",
-    "category": "Mobile Architecture",
-    "memberCount": "95,000+ members",
-    "description": "Tech community on Discord with dedicated mobile dev lounges for code reviews, architecture debates, and performance profiling.",
-    "joinUrl": "https://discord.gg/code",
-    "tags": [
-      "code",
-      "discord",
-      "mobile",
-      "engineering"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "meta-devs-whatsapp",
